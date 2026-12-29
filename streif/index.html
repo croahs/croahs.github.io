@@ -6,8 +6,8 @@
 <title>streif</title>
 <link rel="icon" href="./icon.svg">
 <link rel="manifest" href="./manifest.webmanifest">
-  <script type="module" crossorigin src="./assets/index-Bb65eAzG.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D3rdLq2B.css">
+  <script type="module" crossorigin src="./assets/index-C7J5eQZt.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CGiPsRKa.css">
 </head>
 <body>
 <canvas id="view"></canvas>
@@ -15,7 +15,6 @@
 <div id="speed"></div>
 <div id="lines"></div>
 <div id="crosshair" hidden></div>
-<div id="match"><div id="left"></div><div id="results"></div><div id="news"></div><div id="trouble"></div></div>
 <div id="pause">
   <div id="menu">
     <h1 id="where">streif</h1>
@@ -31,6 +30,7 @@
     <div class="row">
       <label id="who" hidden>navn <input id="name" autocomplete="off" spellcheck="false"></label>
       <button id="make" type="button">ny kamp</button>
+      <button id="fixed" type="button">fixed link</button>
       <button id="copy" type="button" hidden>kopier lenke</button>
       <button id="leave" type="button" hidden>forlat</button>
       <button id="more" type="button" aria-expanded="false" aria-controls="settings">innstillinger</button>
@@ -38,7 +38,7 @@
     </div>
     <div id="crouch" class="keys" hidden><span id="crouchers"></span><kbd>Ctrl+W</kbd>lukker fanen</div>
   </div>
-  <section id="settings" aria-label="innstillinger" hidden>
+  <section id="settings" aria-label="innstillinger" tabindex="-1" hidden>
     <label>config <select id="config"></select></label>
     <span id="note"></span>
     <label>sens <input id="sensitivity" inputmode="decimal" autocomplete="off"></label>
@@ -50,5 +50,6 @@
     </div>
   </section>
 </div>
+<div id="match"><div id="left"></div><div id="results"></div><div id="news"></div><div id="trouble"></div></div>
 </body>
 </html>
