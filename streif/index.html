@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>streif</title>
+<link rel="icon" href="./icon.svg">
+<link rel="manifest" href="./manifest.webmanifest">
+  <script type="module" crossorigin src="./assets/index-Bb65eAzG.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D3rdLq2B.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<object id="keys" tabindex="-1"></object>
+<div id="speed"></div>
+<div id="lines"></div>
+<div id="crosshair" hidden></div>
+<div id="match"><div id="left"></div><div id="results"></div><div id="news"></div><div id="trouble"></div></div>
+<div id="pause">
+  <div id="menu">
+    <h1 id="where">streif</h1>
+    <div class="row">
+      <button id="go" type="button">spill</button>
+      <button id="qwerty" type="button" role="switch">QWERTY</button>
+    </div>
+    <div id="here" class="row">
+      <button id="again" type="button">på nytt <kbd data-key="restart"></kbd></button>
+      <button id="lobby" type="button">lobby <kbd data-key="leave"></kbd></button>
+    </div>
+    <div id="courses"></div>
+    <div class="row">
+      <label id="who" hidden>navn <input id="name" autocomplete="off" spellcheck="false"></label>
+      <button id="make" type="button">ny kamp</button>
+      <button id="copy" type="button" hidden>kopier lenke</button>
+      <button id="leave" type="button" hidden>forlat</button>
+      <button id="more" type="button" aria-expanded="false" aria-controls="settings">innstillinger</button>
+      <button id="window" type="button" hidden>eget vindu</button>
+    </div>
+    <div id="crouch" class="keys" hidden><span id="crouchers"></span><kbd>Ctrl+W</kbd>lukker fanen</div>
+  </div>
+  <section id="settings" aria-label="innstillinger" hidden>
+    <label>config <select id="config"></select></label>
+    <span id="note"></span>
+    <label>sens <input id="sensitivity" inputmode="decimal" autocomplete="off"></label>
+    <label>fov <input id="fov" inputmode="decimal" autocomplete="off"></label>
+    <dl id="binds"></dl>
+    <div class="row">
+      <button id="save" type="button">lagre .cfg</button>
+      <button id="less" type="button">lukk</button>
+    </div>
+  </section>
+</div>
+</body>
+</html>
